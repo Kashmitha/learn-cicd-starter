@@ -39,3 +39,6 @@ jobs:
 
       - name: Format check
         run: test -z $(go fmt ./...)
+
+      - name: Linting check
+        run: staticcheck ./...
