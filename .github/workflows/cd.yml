@@ -17,4 +17,4 @@ jobs:
           go-version-file: 'go.mod'
 
       - name: Build application
-        run: .scripts/buildprod.sh
+        run: ./scripts/buildprod.sh
